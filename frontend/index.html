@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tic Tac Toe</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body>
+<h1>Tic Tac Toe</h1><div class="players"><label>Player X <input id="playerX" maxlength="100"></label><label>Player O <input id="playerO" maxlength="100"></label></div>
+<div class="scores"><div>X Wins <strong id="x_wins">—</strong></div><div>O Wins <strong id="o_wins">—</strong></div><div>Draws <strong id="draws">—</strong></div><div>Total <strong id="total_games">—</strong></div></div>
+<p id="status">Player X's turn</p><div id="board"></div><button id="restart">Restart</button><button id="retry" hidden>Retry saving</button><p id="message" role="status"></p>
+<h2>Match History</h2><table><thead><tr><th>Player X</th><th>Player O</th><th>Winner</th><th>Played at</th></tr></thead><tbody id="history"></tbody></table>
+<h2>Player Statistics</h2><table><thead><tr><th>Player</th><th>Games</th><th>X wins</th><th>O wins</th><th>Total wins</th><th>Draws</th></tr></thead><tbody id="players"></tbody></table></body></html>

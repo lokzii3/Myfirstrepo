@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS games (
+    id SERIAL PRIMARY KEY,
+    match_id UUID UNIQUE NOT NULL,
+    player_x VARCHAR(100) NOT NULL,
+    player_o VARCHAR(100) NOT NULL,
+    winner VARCHAR(10) NOT NULL CHECK (winner IN ('X','O','Draw')),
+    moves JSONB NOT NULL,
+    played_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

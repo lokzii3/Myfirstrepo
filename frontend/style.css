@@ -1,0 +1,7 @@
+body { font-family: Arial,sans-serif; display:flex; flex-direction:column; align-items:center; margin:30px 10px; background:#dae0cb; }
+.players,.scores { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:10px; }
+input { padding:8px; width:130px; } .scores div { background:white; padding:12px; border-radius:8px; text-align:center; } .scores strong { display:block; font-size:24px; }
+#board { display:grid; grid-template-columns:repeat(3, min(100px, 28vw)); gap:5px; }
+.cell { width:100%; aspect-ratio:1; background:#f4f2f2; border:2px solid #333; font-size:2rem; margin:0; } .cell:hover { background:#ddd; }
+button { padding:10px 20px; font-size:1rem; cursor:pointer; margin:10px; } button:disabled { cursor:default; } #status { font-size:1.2rem; } .X { color:#2563eb; } .O { color:#dc2626; }
+table { border-collapse:collapse; width:100%; max-width:700px; background:white; table-layout:fixed; } th,td { border:1px solid #aaa; padding:8px; text-align:center; overflow-wrap:anywhere; } th { background:#465b35; color:white; } #message { min-height:20px; }
